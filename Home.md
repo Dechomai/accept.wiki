@@ -11,7 +11,7 @@ If you want more generally to understand the Accept project, how the community w
 [GitHub](https://github.com/dechomai/accept) | Issues are used for bugs and features from the backlog that will be implemented.
 [ZenHub](https://www.zenhub.io/) | For agile kanban issue management.
 
-A full set of tools used can be seen on [StackShare](http://stackshare.io/dechomai/accept) (setup for UK but similar for most instances).
+A full set of tools used can be seen on [StackShare](https://stackshare.io/accept/accept-marketplace).
 
 ## Deployment and server admin wiki
 
